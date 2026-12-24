@@ -1,5 +1,11 @@
 # Motion Detection System
 
+[Tinkercad Simulation](https://www.tinkercad.com/things/2anpdydPlm2-motion-detection-system/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall)
+
+![Project](images/Captură%20de%20ecran%202026-12-24%20122344.png)
+
+> This project was designed and tested exclusively using Tinkercad Circuits.
+
 ## Project Description
  This project uses an **Arduino Uno**, to which a **PIR Motion Sensor** is attached, that will detect motion by sensing changes in the infrared radiation emitted by warm objects.
  
